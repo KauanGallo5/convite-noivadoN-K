@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- 🔥 IMPORTANTE PARA CELULAR -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Noivado Kauan & Nicolly</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: #6b7d5c;
+  text-align: center;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  height: auto;
+  padding: 40px 0;
+
+  width: 100%;
+  display: flex;
+  flex-direction: column; /* 🔥 imagem em cima, texto embaixo */
+  align-items: center;
+}
+
+/* IMAGEM */
+.hero img {
+  position: relative; /* 🔥 remove o absolute */
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+/* TEXTO */
+.hero-text {
+  
+  position: static;
+  margin-top: 80px;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 50px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.versiculo {
+  margin-top: 70px;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.5;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #f4f4f4;
+}
+
+.versiculo strong {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+/* ================= SEÇÕES ================= */
+
+.section {
+  padding: 60px 20px;
+  background: #6b7d5c;
+}
+
+/* ================= TÍTULOS ================= */
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+/* LINHA DECORATIVA */
+.section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #f4c2c2;
+  margin: 10px auto 0;
+}
+
+/* ================= TEXTO ================= */
+
+.info p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* ================= BOTÕES ================= */
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: #f4c2c2;
+  color: #55664a;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e8a9a9;
+}
+
+.presente {
+  font-weight: bold;
+}
+
+/* ================= CONTADOR ================= */
+
+#contador {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.tempo {
+  background: #f4c2c2;
+  padding: 12px 15px;
+  border-radius: 12px;
+  min-width: 70px;
+}
+
+.tempo span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6b7d5c;
+  font-family: 'Playfair Display', serif;
+}
+
+.tempo p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #333;
+}
+
+/* ================= DECORAÇÃO ================= */
+
+.decoracao {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0 25px;
+}
+
+.decoracao svg {
+  width: 500px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  font-size: 14px;
+  padding: 20px;
+  color: white;
+}
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 768px) {
+
+  .hero img {
+    max-height: 70vh;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+    padding: 0 10px;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  .info p {
+    font-size: 16px;
+  }
+
+  .tempo {
+    min-width: 60px;
+    padding: 10px;
+  }
+
+  .tempo span {
+    font-size: 20px;
+  }
+
+  .decoracao svg {
+    width: 250px;
+  }
+}
+
+.btn-musica {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: rgba(255, 255, 255, 0.2); /* 🔥 transparente */
+  backdrop-filter: blur(5px); /* efeito vidro */
+  
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 50%;
+  
+  width: 65px;
+  height: 65px;
+
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 3;
+  transition: all 0.3s ease;
+}
+
+/* efeito ao passar o mouse */
+.btn-musica:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+@media (max-width: 768px) {
+  .btn-musica {
+    top: 30%; /* 🔥 ajusta levemente pra cima */
+  }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musica" loop>
+  <source src="musica.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HERO -->
+<section class="hero">
+  <button class="btn-musica" onclick="toggleMusica()" id="btnPlay">
+  ▶
+</button>
+
+  <img src="foto.jpg.jpg" alt="Casal">
+  <div class="hero-text">
+    <h1>Nicolly & Kauan</h1>
+
+  <p class="versiculo">
+    “E àquele que, segundo o Seu poder que atua em nós,
+    pode fazer mais e infinitamente além de tudo que peçamos
+    ou possamos imaginar.”<br>
+    <strong>Efésios 3:20</strong>
+  </p>
+</div>
+  </div>
+</section>
+
+<!-- DECORAÇÃO -->
+<div class="decoracao">
+  <svg viewBox="0 0 200 40">
+    <path d="M10 22 C25 5, 45 35, 65 18 C75 10, 85 25, 90 20"
+          stroke="#fff" stroke-width="1.2" fill="none"/>
+
+    <path d="M100 26 C97 22, 92 22, 92 27 C92 32, 100 35, 100 35 C100 35, 108 32, 108 27 C108 22, 103 22, 100 26 Z"
+          fill="#fff"/>
+
+    <path d="M110 20 C115 25, 125 10, 135 18 C155 35, 175 5, 190 22"
+          stroke="#fff" stroke-width="1.2" fill="none"/>
+  </svg>
+</div>
+
+<!-- INFO -->
+<section class="section info">
+
+  <h2>Nosso Noivado</h2>
+
+  <p><strong>Data:</strong> 20 de Junho de 2026</p>
+  <p><strong>Horário:</strong> 18:30</p>
+  <p><strong>Local:</strong> Passeio das Palmeiras, 555<br>Condomínio Central Park</p>
+
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Passeio+das+Palmeiras+555+Condominio+Central+Park" target="_blank">
+    Ver Local no Mapa
+  </a>
+
+</section>
+
+<!-- RSVP -->
+<section class="section rsvp">
+
+  <h2>Confirmação de Presença</h2>
+  <p>Por favor, confirme sua presença.</p>
+
+  <a class="btn" href="https://forms.gle/h951JbRhsiAJ5LoaA" target="_blank">
+    Confirmar Presença
+  </a>
+
+</section>
+<!-- DECORAÇÃO -->
+<div class="decoracao">
+  <svg viewBox="0 0 200 40">
+    <path d="M10 22 C25 5, 45 35, 65 18 C75 10, 85 25, 90 20"
+          stroke="#fff" stroke-width="1.2" fill="none"/>
+
+    <path d="M100 26 C97 22, 92 22, 92 27 C92 32, 100 35, 100 35 C100 35, 108 32, 108 27 C108 22, 103 22, 100 26 Z"
+          fill="#fff"/>
+
+    <path d="M110 20 C115 25, 125 10, 135 18 C155 35, 175 5, 190 22"
+          stroke="#fff" stroke-width="1.2" fill="none"/>
+  </svg>
+</div>
+<!-- PRESENTES -->
+<section class="section">
+
+  <h2>Lista de Presentes</h2>
+
+  <p>Sua presença é o nosso maior presente<br>
+  Mas, se quiser nos presentear, veja a lista especial.</p>
+
+  <a class="btn presente" href="https://lista.havan.com.br/Convidado/ItensListaPresente/929448" target="_blank">
+    Ver Lista de Presentes
+  </a>
+
+</section>
+
+<!-- CONTADOR -->
+<div id="contador">
+  <div class="tempo"><span id="dias">0</span><p>Dias</p></div>
+  <div class="tempo"><span id="horas">0</span><p>Horas</p></div>
+  <div class="tempo"><span id="minutos">0</span><p>Min</p></div>
+  <div class="tempo"><span id="segundos">0</span><p>Seg</p></div>
+</div>
+
+<!-- FRASE -->
+<section class="section">
+  <h3>“O começo do nosso para sempre”</h3>
+  <p>Depois de tantos sonhos, planos e orações, chegou a hora de dar mais um passo em direção ao nosso para sempre.<br> E não poderíamos viver esse momento tão importante sem a presença de pessoas especiais como você ao nosso lado.</p>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  Com amor, Kauan & Nicolly
+</div>
+
+<!-- CONTADOR JS -->
+<script>
+  const dataEvento = new Date("June 20, 2026 18:30:00").getTime();
+
+  setInterval(() => {
+    const agora = new Date().getTime();
+    const distancia = dataEvento - agora;
+
+    document.getElementById("dias").innerText = Math.floor(distancia / (1000 * 60 * 60 * 24));
+    document.getElementById("horas").innerText = Math.floor((distancia / (1000 * 60 * 60)) % 24);
+    document.getElementById("minutos").innerText = Math.floor((distancia / (1000 * 60)) % 60);
+    document.getElementById("segundos").innerText = Math.floor((distancia / 1000) % 60);
+
+  }, 1000);
+
+  
+
+const musica = document.getElementById("musica");
+musica.volume = 0.20; // 🔥 volume suave
+
+function toggleMusica() {
+  const btn = document.getElementById("btnPlay");
+
+  if (musica.paused) {
+    musica.play();
+    btn.innerHTML = "❚❚";
+  } else {
+    musica.pause();
+    btn.innerHTML = "▶";
+  }
+}
+</script>
+
+</body>
+</html>
